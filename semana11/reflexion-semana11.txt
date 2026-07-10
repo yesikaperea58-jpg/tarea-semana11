@@ -1,8 +1,1 @@
-Una plataforma tecnológica que promueve participación ciudadana necesita una base de datos para guardar información de manera organizada.
-También requiere autenticación de usuarios para identificar quién accede y qué acciones puede realizar.
-La protección de información evita el uso indebido de datos sensibles y protege la privacidad de la comunidad.
-Con una base de datos clara, la plataforma puede registrar causas, apoyos y seguimientos de forma confiable.
-Con autenticación, se controla el acceso a funciones importantes y se reduce el riesgo de manipulación.
-Con buenas medidas de seguridad, los usuarios se sienten más seguros al participar.
-Esto permite construir una herramienta útil, responsable y confiable para la ciudadanía.
-La combinación de estos elementos fortalece la transparencia y la confianza en el sistema.
+Una plataforma tecnológica que promueve participación ciudadana necesita una base de datos para guardar información de manera organizada,también requiere autenticación de usuarios para identificar quién accede y qué acciones puede realizar ,la protección de información evita el uso indebido de datos sensibles y protege la privacidad de la comunidad Con una base de datos clara, la plataforma puede registrar causas, apoyos y seguimientos de forma confiablecon autenticación, se controla el acceso a funciones importantes y se reduce el riesgo de manipulación,con buenas medidas de seguridad, los usuarios se sienten más seguros al participar.Esto permite construir una herramienta útil, responsable y confiable para la ciudadanía.la combinación de estos elementos fortalece la transparencia y la confianza en el sistema.
